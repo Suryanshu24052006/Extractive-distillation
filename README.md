@@ -1,5 +1,16 @@
 
-# P1 — EG extractive distillation to fuel ethanol (Suryanshu Gautam Chandel)
+# Fuel-Grade Ethanol by Ethylene-Glycol Extractive Distillation
+
+Inter IIT Tech Meet 15.0 Prepathon, Chemical Process PS (P1). Author: Suryanshu Gautam Chandel, IIT (BHU) Varanasi.
+
+## Screenshots
+
+| Flowsheet | Thermodynamic validation |
+|---|---|
+| ![Flowsheet](report/fig_flowsheet.png) | ![VLE validation](report/fig_validation.png) |
+| **Reflux sensitivity (Q1)** | **Pressure sensitivity (Q4)** |
+| ![Reflux](report/fig_q1_reflux.png) | ![Pressure](report/fig_q4_pressure.png) |
+
 
 **Read first:** `report/P1_report.pdf` (report-only editorial edition; page count in `editorial_verification.json`). Read `EDITORIAL_NOTES.md` before regenerating the report: the unchanged original builder can overwrite the edited wording.
 
