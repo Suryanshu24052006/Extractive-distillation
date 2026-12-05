@@ -1,0 +1,19 @@
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim.json
+  NRTL Ethanol/Water: A12=-57.9601 A21=1241.7396 alpha=0.2937
+  NRTL Ethanol/Ethylene glycol: A12=390.3655 A21=78.9366 alpha=0.3
+  NRTL Water/Ethylene glycol: A12=262.1809 A21=-310.4497 alpha=0.3
+
+=== calculating step reopened closed loop (regressed pairs applied) ...
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_final_closed_loop.dwxmz
+
+=== calculating step reloaded saved file, parameters untouched ...
+Estimated NRTL IP set for Water/Ethylene glycol: -670.72/669.14/0.2
+Traceback (most recent call last):
+  File "C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\reopen_check.py", line 29, in <module>
+    S = {t: B.stream_data(obj(t)) for t in ("PRODUCT", "WATER", "MAKEUP-EG", "SOLVENT", "LEAN-EG")}
+            ~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\build_dwsim_flowsheet.py", line 114, in stream_data
+    out = dict(T_C=ms.GetTemperature() - 273.15, P_kPa=ms.GetPressure() / 1e3,
+                   ^^^^^^^^^^^^^^^^^
+AttributeError: 'ISimulationObject' object has no attribute 'GetTemperature'
+EXIT 1 

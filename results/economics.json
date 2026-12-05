@@ -1,0 +1,115 @@
+{
+ "design": {
+  "N1": 37,
+  "NS1": 3,
+  "NF1": 23,
+  "P1_top_kPa": 30.025093812355788,
+  "RR1": 0.6801844765186598,
+  "S": 50.57456335373604,
+  "T_solv_C": 83.32248728168379,
+  "etoh_rec_D1": 0.9994173361717286,
+  "N2": 11,
+  "NF2": 5,
+  "P2_top_kPa": 10.404946788340212,
+  "RR2": 0.5196879521082547,
+  "xw_recycle": 0.0022725957772716846,
+  "dP1_kPa": 0.7,
+  "dP2_kPa": 0.1,
+  "model": "NRTL",
+  "T_feed_C": 35.0,
+  "vv_margin": 0.1
+ },
+ "product_L_h": 2515.4802809475027,
+ "product_ML_yr": 19.922603825104222,
+ "utilities": {
+  "LP_kg_per_L": 0.7751274454737842,
+  "MP_kg_per_L": 0.0,
+  "CW_m3_per_L": 0.03879082558219631,
+  "CW_m3_h": 97.57755683368876,
+  "EG_makeup_kg_per_L": 2.7862662040430463e-06,
+  "EG_makeup_t_per_yr": 0.05550967773442661,
+  "steam_Rs_h": 3119.7084868968236,
+  "cw_Rs_h": 390.31022733475504,
+  "eg_Rs_h": 0.42052786162444405,
+  "total_Rs_h": 3510.439242093203,
+  "Rs_per_L": 1.3955343910590825,
+  "annual_Rs_lakh": 278.02678797378167,
+  "product_ML_per_yr": 19.922603825104222
+ },
+ "ed_cost_Rs_per_L": {
+  "steam": 1.2402039127580546,
+  "cw": 0.15516330232878525,
+  "eg": 0.00016717597224258279,
+  "total": 1.3955343910590825
+ },
+ "sieve_cost_Rs_per_L": {
+  "steam": 0.96,
+  "elec": 0.24,
+  "ads": 0.06023309054049929,
+  "total": 1.2602330905404993
+ },
+ "ed_annual_lakh": 278.02678797378167,
+ "sieve_annual_lakh": 251.07124590125065,
+ "decision": "molecular sieves",
+ "breakeven": {
+  "steam_price_multiplier": 0.5171327224277176,
+  "MP_price_Rs_t": null,
+  "sieve_steam_kg_per_L": 0.6845633128241146,
+  "sieve_adsorbent_lakh_per_yr": 38.955542072531024,
+  "sieve_kWh_per_L": 0.046912662564822905,
+  "EG_extra_loss_kg_h": null
+ },
+ "relative_change_to_flip": {
+  "steam_price_multiplier": -0.4828672775722824,
+  "MP_price_Rs_t": null,
+  "sieve_steam_kg_per_L": 0.1409388547068578,
+  "sieve_adsorbent_lakh_per_yr": 2.246295172710919,
+  "sieve_kWh_per_L": 0.5637554188274302,
+  "EG_extra_loss_kg_h": null
+ },
+ "glycol": {
+  "loss_in_product_kg_h": 0.006145381205406771,
+  "loss_in_water_kg_h": 0.0008634164883339633,
+  "makeup_kg_h": 0.007008797693740734,
+  "makeup_t_per_yr": 0.05550967773442661,
+  "makeup_Rs_lakh_per_yr": 0.033305806640655966,
+  "inventory_circulating_kg_h": 3139.053906309554
+ },
+ "steam": {
+  "C101": {
+   "level": "LP",
+   "kg_h": 1703.2982771871186,
+   "cost_h": 2725.27724349939,
+   "approach_C": 12.155172520511996
+  },
+  "C102": {
+   "level": "LP",
+   "kg_h": 246.51952712339607,
+   "cost_h": 394.4312433974337,
+   "approach_C": 12.965823447717753
+  }
+ },
+ "cw": {
+  "C101": {
+   "m3_h": 72.57666736325677,
+   "T_return_C": 42.0,
+   "cost_h": 290.3066694530271,
+   "approach_hot_end": 8.91747447471397,
+   "approach_cold_end": 18.42061742688219
+  },
+  "C102": {
+   "m3_h": 14.759557852860816,
+   "T_return_C": 41.69786332550086,
+   "cost_h": 59.03823141144326,
+   "approach_hot_end": 5.0,
+   "approach_cold_end": 13.800858913202603
+  },
+  "E101": {
+   "m3_h": 10.241331617571175,
+   "T_return_C": 42.0,
+   "cost_h": 40.9653264702847,
+   "approach_hot_end": 92.50359756220894,
+   "approach_cold_end": 51.32248728168379
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "basis_step": "C",
+ "run_dir": "dwsim/run_selected",
+ "design_P1_top_kPa": 30.025093812355784,
+ "RR2": 0.5196879521082547,
+ "T_feed_C": 35.0,
+ "errors": [],
+ "recycle_converged": true,
+ "glycol_balance": {
+  "makeup_g_h": 8.145319426333558,
+  "eg_out_g_h": 8.144203311134914,
+  "imbalance_g_h": 0.0011161151986440335,
+  "history": [
+   {
+    "iter": 0,
+    "makeup_kmol_h": 0.00011292156804355386,
+    "eg_out_kmol_h": 0.00013123218570273827
+   },
+   {
+    "iter": 1,
+    "makeup_kmol_h": 0.00013123218770273826,
+    "eg_out_kmol_h": 0.000131214205567038
+   }
+  ]
+ },
+ "dwsim_EG_loss_kg_h": 0.008144182316862023,
+ "dwsim_EG_loss_t_yr": 0.06450192394954722,
+ "python_EG_loss_kg_h": 0.007008797693740734,
+ "python_EG_D2_kg_h": 0.0008634164883339633,
+ "dwsim_EG_D2_kg_h": 0.002063503368239669
+}

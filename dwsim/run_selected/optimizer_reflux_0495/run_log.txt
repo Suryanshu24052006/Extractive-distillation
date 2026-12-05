@@ -1,0 +1,48 @@
+START 19-10-2026 20:22:30.04 
+==== STEPS A,B ==== 
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim.json
+  NRTL Ethanol/Water: A12=-57.9601 A21=1241.7396 alpha=0.2937
+  NRTL Ethanol/Ethylene glycol: A12=390.3655 A21=78.9366 alpha=0.3
+  NRTL Ethylene glycol/Water: A12=-310.4497 A21=262.1809 alpha=0.3
+
+=== calculating step A (C-101, fresh solvent) ...
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_stepA_C101_fresh_solvent.dwxmz
+  product: {'Ethanol': 0.9838617301588249, 'Water': 0.01613603615433126, 'Ethylene glycol': 2.2336868438755743e-06}
+
+=== calculating step B (two columns, open loop) ...
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_stepB_two_columns.dwxmz
+
+STATUS: CONVERGED (no DWSIM errors)
+==== FULL LOOP A,B,C ==== 
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim.json
+  NRTL Ethanol/Water: A12=-57.9601 A21=1241.7396 alpha=0.2937
+  NRTL Ethanol/Ethylene glycol: A12=390.3655 A21=78.9366 alpha=0.3
+  NRTL Ethylene glycol/Water: A12=-310.4497 A21=262.1809 alpha=0.3
+
+=== calculating step A (C-101, fresh solvent) ...
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_stepA_C101_fresh_solvent.dwxmz
+  product: {'Ethanol': 0.9838617301588249, 'Water': 0.01613603615433126, 'Ethylene glycol': 2.2336868438755743e-06}
+
+=== calculating step B (two columns, open loop) ...
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_stepB_two_columns.dwxmz
+  REC-1 tolerances: DWSIM defaults (closure of the glycol balance is reported below)
+
+=== calculating step C (closed recycle loop) ...
+  make-up loop 0: make-up 38.51 g/h, EG out 203.72 g/h
+
+=== calculating step C (make-up loop 1) ...
+  make-up loop 1: make-up 203.72 g/h, EG out 155.69 g/h
+
+=== calculating step C (make-up loop 2) ...
+  make-up loop 2: make-up 155.69 g/h, EG out 172.33 g/h
+
+=== calculating step C (make-up loop 3) ...
+  make-up loop 3: make-up 172.33 g/h, EG out 166.65 g/h
+
+=== calculating step C (make-up loop 4) ...
+  glycol balance: in 166.65 g/h, out 168.58 g/h
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_final_closed_loop.dwxmz
+  recycle converged: True
+
+STATUS: CONVERGED (no DWSIM errors)
+EXIT 0 19-10-2026 20:52:21.48 

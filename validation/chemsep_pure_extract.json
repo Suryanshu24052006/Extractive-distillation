@@ -1,0 +1,1492 @@
+{
+ "Water": {
+  "LibraryIndex": [
+   "1921",
+   null
+  ],
+  "CompoundID": [
+   "Water",
+   null
+  ],
+  "StructureFormula": [
+   "HOH",
+   null
+  ],
+  "Family": [
+   "84",
+   null
+  ],
+  "CriticalTemperature": [
+   "647.14",
+   "K"
+  ],
+  "CriticalPressure": [
+   "2.2064E+07",
+   "Pa"
+  ],
+  "CriticalVolume": [
+   "0.05595",
+   "m3/kmol"
+  ],
+  "CriticalCompressibility": [
+   "0.229",
+   "_"
+  ],
+  "NormalBoilingPointTemperature": [
+   "373.15",
+   "K"
+  ],
+  "NormalMeltingPointTemperature": [
+   "273.15",
+   "K"
+  ],
+  "TriplePointTemperature": [
+   "273.16",
+   "K"
+  ],
+  "TriplePointPressure": [
+   "611.73",
+   "Pa"
+  ],
+  "MolecularWeight": [
+   "18.01528",
+   "kg/kmol"
+  ],
+  "LiquidVolumeAtNormalBoilingPoint": [
+   "0.01807",
+   "m3/kmol"
+  ],
+  "AcentricityFactor": [
+   "0.344",
+   "_"
+  ],
+  "RadiusOfGyration": [
+   "6.15E-11",
+   "m"
+  ],
+  "SolubilityParameter": [
+   "47860",
+   "J0.5/m1.5"
+  ],
+  "DipoleMoment": [
+   "6.17E-30",
+   "Coulomb.m"
+  ],
+  "VanDerWaalsVolume": [
+   "0.01237",
+   "m3/kmol"
+  ],
+  "VanDerWaalsArea": [
+   "2.26E+08",
+   "m2/kmol"
+  ],
+  "HeatOfFormation": [
+   "-2.41814E+08",
+   "J/kmol"
+  ],
+  "GibbsEnergyOfFormation": [
+   "-2.2859E+08",
+   "J/kmol"
+  ],
+  "AbsEntropy": [
+   "188724",
+   "J/kmol/K"
+  ],
+  "HeatOfFusionAtMeltingPoint": [
+   "6001740",
+   "J/kmol"
+  ],
+  "MatthiasCopemanC1": [
+   "1.0783",
+   "_"
+  ],
+  "SolidDensity": {
+   "eqno": "2",
+   "A": "52.967",
+   "B": "-0.0075822",
+   "Tmin": "233.15",
+   "Tmax": "273.15"
+  },
+  "LiquidDensity": {
+   "eqno": "106",
+   "A": "32.51621",
+   "B": "-3.213004",
+   "C": "7.92411",
+   "D": "-7.359898",
+   "E": "2.703522",
+   "Tmin": "253.1",
+   "Tmax": "647.29"
+  },
+  "VaporPressure": {
+   "eqno": "101",
+   "A": "74.55502",
+   "B": "-7295.586",
+   "C": "-7.442448",
+   "D": "0.0000042881",
+   "E": "2",
+   "Tmin": "263.15",
+   "Tmax": "647.29"
+  },
+  "HeatOfVaporization": {
+   "eqno": "106",
+   "A": "5.964E+07",
+   "B": "0.86515",
+   "C": "-1.1134",
+   "D": "0.67764",
+   "E": "-0.026925",
+   "Tmin": "273.15",
+   "Tmax": "647.28"
+  },
+  "SolidHeatCapacityCp": {
+   "eqno": "100",
+   "A": "-262.51",
+   "B": "140.52",
+   "C": "-0.0000038869",
+   "D": "-1.1996E-08",
+   "E": "7.1879E-11",
+   "Tmin": "3.15",
+   "Tmax": "273.15"
+  },
+  "LiquidHeatCapacityCp": {
+   "eqno": "16",
+   "A": "75539",
+   "B": "-22297",
+   "C": "136.02",
+   "D": "-0.25622",
+   "E": "0.00018273",
+   "Tmin": "273.1",
+   "Tmax": "533.15"
+  },
+  "IdealGasHeatCapacityCp": {
+   "eqno": "16",
+   "A": "33200",
+   "B": "-878.9001",
+   "C": "8.436956",
+   "D": "0.00207627",
+   "E": "-6.467085E-07",
+   "Tmin": "50",
+   "Tmax": "1600"
+  },
+  "SecondVirialCoefficient": {
+   "eqno": "104",
+   "A": "0.01973",
+   "B": "-22.635",
+   "C": "-18.029",
+   "D": "-2747",
+   "E": "498.58",
+   "Tmin": "273.15",
+   "Tmax": "2000"
+  },
+  "LiquidViscosity": {
+   "eqno": "101",
+   "A": "-133.7",
+   "B": "6785.7",
+   "C": "18.47",
+   "D": "-0.000014736",
+   "E": "2",
+   "Tmin": "273.1",
+   "Tmax": "647.13"
+  },
+  "VaporViscosity": {
+   "eqno": "102",
+   "A": "7.002327E-08",
+   "B": "0.934576",
+   "C": "195.6338",
+   "D": "-13045.99",
+   "Tmin": "273.16",
+   "Tmax": "1073.15"
+  },
+  "LiquidThermalConductivity": {
+   "eqno": "16",
+   "A": "-1.5697",
+   "B": "-55.141",
+   "C": "0.7832",
+   "D": "0.0011484",
+   "E": "-0.0000018151",
+   "Tmin": "273.1",
+   "Tmax": "633.15"
+  },
+  "VaporThermalConductivity": {
+   "eqno": "102",
+   "A": "0.0000065986",
+   "B": "1.3947",
+   "C": "59.478",
+   "D": "-15484",
+   "Tmin": "273.16",
+   "Tmax": "1073.15"
+  },
+  "SurfaceTension": {
+   "eqno": "16",
+   "A": "-0.031819",
+   "B": "167.09",
+   "C": "-3.6781",
+   "D": "0.0053717",
+   "E": "-0.0000084188",
+   "Tmin": "265.1",
+   "Tmax": "647.1"
+  },
+  "RPPHeatCapacityCp": {
+   "eqno": "100",
+   "A": "33444.62",
+   "B": "-5.799206",
+   "C": "0.0251681",
+   "D": "-0.0000143103",
+   "E": "2.76249E-09",
+   "Tmin": "50",
+   "Tmax": "1000"
+  },
+  "RelativeStaticPermittivity": {
+   "eqno": "121",
+   "A": "1.78042",
+   "B": "28066.24",
+   "C": "-0.635922",
+   "D": "-0.0472309",
+   "E": "1",
+   "Tmin": "238",
+   "Tmax": "635"
+  },
+  "AntoineVaporPressure": {
+   "eqno": "10",
+   "A": "23.401",
+   "B": "3987.3",
+   "C": "-37.161",
+   "Tmin": "273.1",
+   "Tmax": "573.15"
+  },
+  "LiquidViscosityRPS": {
+   "eqno": "13",
+   "A": "-0.886",
+   "B": "-0.026811",
+   "C": "0.000020554",
+   "Tmin": "273.1",
+   "Tmax": "647.13"
+  },
+  "COSTALDVolume": [
+   "0.04357",
+   "m3/kmol"
+  ],
+  "DiameterLJ": [
+   "2.52E-10",
+   "m"
+  ],
+  "EnergyLJ": [
+   "775",
+   "K"
+  ],
+  "RacketParameter": [
+   "0.2338",
+   "_"
+  ],
+  "FullerVolume": [
+   "13.11",
+   "_"
+  ],
+  "MatthiasCopemanC2": [
+   "-0.58321",
+   "_"
+  ],
+  "Parachor": [
+   "0.00926",
+   "kg0.25.m3/s0.5/kmol"
+  ],
+  "SpecificGravity": [
+   "0.997986",
+   "_"
+  ],
+  "Charge": [
+   "0",
+   "_"
+  ],
+  "CostaldAcentricFactor": [
+   "-0.65445",
+   "_"
+  ],
+  "WilsonVolume": [
+   "0.0180674",
+   "m3/kmol"
+  ],
+  "UniquacR": [
+   "0.92",
+   "_"
+  ],
+  "UniquacQ": [
+   "1.4",
+   "_"
+  ],
+  "UniquacQP": [
+   "1",
+   "_"
+  ],
+  "ApiSrkS1": [
+   "1.243997",
+   "_"
+  ],
+  "ApiSrkS2": [
+   "0.201789",
+   "_"
+  ],
+  "MatthiasCopemanC3": [
+   "0.54619",
+   "_"
+  ],
+  "ChaoSeaderAcentricFactor": [
+   "0.328",
+   "_"
+  ],
+  "ChaoSeaderSolubilityParameter": [
+   "47812.7",
+   "J0.5/m1.5"
+  ],
+  "ChaoSeaderLiquidVolume": [
+   "0.0180674",
+   "m3/kmol"
+  ],
+  "UnifacVLE": [
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "UnifacLLE": [
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "Asog": {
+   "group": "1"
+  },
+  "GCmethod": {
+   "group": "1"
+  },
+  "Umr": {
+   "group": "1"
+  },
+  "ModifiedUnifac": [
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "CAS": [
+   "7732-18-5",
+   null
+  ],
+  "Smiles": [
+   "O",
+   null
+  ]
+ },
+ "Ethanol": {
+  "LibraryIndex": [
+   "1102",
+   null
+  ],
+  "CompoundID": [
+   "Ethanol",
+   null
+  ],
+  "StructureFormula": [
+   "CH3CH2OH",
+   null
+  ],
+  "Family": [
+   "27",
+   null
+  ],
+  "CriticalTemperature": [
+   "513.92",
+   "K"
+  ],
+  "CriticalPressure": [
+   "6148000",
+   "Pa"
+  ],
+  "CriticalVolume": [
+   "0.167",
+   "m3/kmol"
+  ],
+  "CriticalCompressibility": [
+   "0.24",
+   "_"
+  ],
+  "NormalBoilingPointTemperature": [
+   "351.8",
+   "K"
+  ],
+  "NormalMeltingPointTemperature": [
+   "159.05",
+   "K"
+  ],
+  "TriplePointTemperature": [
+   "159.05",
+   "K"
+  ],
+  "TriplePointPressure": [
+   "0.000495642",
+   "Pa"
+  ],
+  "MolecularWeight": [
+   "46.06844",
+   "kg/kmol"
+  ],
+  "LiquidVolumeAtNormalBoilingPoint": [
+   "0.05868",
+   "m3/kmol"
+  ],
+  "AcentricityFactor": [
+   "0.649",
+   "_"
+  ],
+  "RadiusOfGyration": [
+   "2.259E-10",
+   "m"
+  ],
+  "SolubilityParameter": [
+   "26140",
+   "J0.5/m1.5"
+  ],
+  "DipoleMoment": [
+   "5.64E-30",
+   "Coulomb.m"
+  ],
+  "VanDerWaalsVolume": [
+   "0.03194",
+   "m3/kmol"
+  ],
+  "VanDerWaalsArea": [
+   "4.93E+08",
+   "m2/kmol"
+  ],
+  "HeatOfFormation": [
+   "-2.3495E+08",
+   "J/kmol"
+  ],
+  "GibbsEnergyOfFormation": [
+   "-1.6785E+08",
+   "J/kmol"
+  ],
+  "AbsEntropy": [
+   "280640",
+   "J/kmol/K"
+  ],
+  "HeatOfFusionAtMeltingPoint": [
+   "4931000",
+   "J/kmol"
+  ],
+  "MatthiasCopemanC1": [
+   "1.3327",
+   "_"
+  ],
+  "HeatOfCombustion": [
+   "-1.235E+09",
+   "J/kmol"
+  ],
+  "SolidDensity": {
+   "eqno": "2",
+   "A": "24.584",
+   "B": "-0.016742",
+   "Tmin": "63.62",
+   "Tmax": "159.05"
+  },
+  "LiquidDensity": {
+   "eqno": "105",
+   "A": "1.3539",
+   "B": "0.24957",
+   "C": "515.66",
+   "D": "0.22099",
+   "Tmin": "159",
+   "Tmax": "515.65"
+  },
+  "VaporPressure": {
+   "eqno": "101",
+   "A": "88.0754",
+   "B": "-7652.06",
+   "C": "-9.471507",
+   "D": "5.928087E-06",
+   "E": "2",
+   "Tmin": "159.05",
+   "Tmax": "516.25"
+  },
+  "HeatOfVaporization": {
+   "eqno": "106",
+   "A": "6.3899E+07",
+   "B": "1.2782",
+   "C": "-2.673",
+   "D": "2.7973",
+   "E": "-1.0209",
+   "Tmin": "159.05",
+   "Tmax": "515.65"
+  },
+  "SolidHeatCapacityCp": {
+   "eqno": "100",
+   "A": "-12797",
+   "B": "1133.1",
+   "C": "-7.3716",
+   "D": "0.021296",
+   "E": "-0.0000012564",
+   "Tmin": "20",
+   "Tmax": "159"
+  },
+  "LiquidHeatCapacityCp": {
+   "eqno": "16",
+   "A": "76684",
+   "B": "675.72",
+   "C": "-0.093875",
+   "D": "0.037153",
+   "E": "-0.000031214",
+   "Tmin": "158.5",
+   "Tmax": "399.82"
+  },
+  "IdealGasHeatCapacityCp": {
+   "eqno": "16",
+   "A": "44530",
+   "B": "-660.89",
+   "C": "12.153",
+   "D": "0.000019532",
+   "E": "-1.5636E-08",
+   "Tmin": "150",
+   "Tmax": "1500"
+  },
+  "SecondVirialCoefficient": {
+   "eqno": "104",
+   "A": "0.03174",
+   "B": "-35.721",
+   "C": "-17.382",
+   "D": "-6686.6",
+   "E": "-21212",
+   "Tmin": "263",
+   "Tmax": "2000"
+  },
+  "LiquidViscosity": {
+   "eqno": "101",
+   "A": "8.061",
+   "B": "774.76",
+   "C": "-3.0701",
+   "D": "-4.3408E-09",
+   "E": "2",
+   "Tmin": "200",
+   "Tmax": "473"
+  },
+  "VaporViscosity": {
+   "eqno": "102",
+   "A": "1.2467E-07",
+   "B": "0.7862",
+   "C": "76.034",
+   "D": "-2017.3",
+   "Tmin": "200",
+   "Tmax": "1000"
+  },
+  "LiquidThermalConductivity": {
+   "eqno": "16",
+   "A": "0.10247",
+   "B": "-120.39",
+   "C": "-0.48487",
+   "D": "-0.0071706",
+   "E": "0.000003461",
+   "Tmin": "159.05",
+   "Tmax": "473"
+  },
+  "VaporThermalConductivity": {
+   "eqno": "102",
+   "A": "-0.01001",
+   "B": "0.64925",
+   "C": "-7360.5",
+   "D": "-255250",
+   "Tmin": "159.05",
+   "Tmax": "1000"
+  },
+  "SurfaceTension": {
+   "eqno": "16",
+   "A": "-0.078773",
+   "B": "19.874",
+   "C": "-2.3731",
+   "D": "0.00067227",
+   "E": "-0.0000021132",
+   "Tmin": "273.15",
+   "Tmax": "503.15"
+  },
+  "RPPHeatCapacityCp": {
+   "eqno": "100",
+   "A": "36550",
+   "B": "5.2215",
+   "C": "0.46112",
+   "D": "-0.00058401",
+   "E": "2.2324E-07",
+   "Tmin": "50",
+   "Tmax": "1000"
+  },
+  "RelativeStaticPermittivity": {
+   "eqno": "121",
+   "A": "-25.13869",
+   "B": "17834.39",
+   "C": "-2.936184",
+   "D": "0.0226118",
+   "E": "1.015427",
+   "Tmin": "288",
+   "Tmax": "510"
+  },
+  "AntoineVaporPressure": {
+   "eqno": "10",
+   "A": "22.994",
+   "B": "3337.3",
+   "C": "-60.406",
+   "Tmin": "308.5",
+   "Tmax": "458.7"
+  },
+  "LiquidViscosityRPS": {
+   "eqno": "13",
+   "A": "2.9282",
+   "B": "-0.045463",
+   "C": "0.000042849",
+   "Tmin": "200",
+   "Tmax": "440"
+  },
+  "COSTALDVolume": [
+   "0.169282",
+   "m3/kmol"
+  ],
+  "DiameterLJ": [
+   "4.31E-10",
+   "m"
+  ],
+  "EnergyLJ": [
+   "431",
+   "K"
+  ],
+  "FullerVolume": [
+   "51.77",
+   "_"
+  ],
+  "MatthiasCopemanC2": [
+   "0.96946",
+   "_"
+  ],
+  "Parachor": [
+   "0.022601",
+   "kg0.25.m3/s0.5/kmol"
+  ],
+  "SpecificGravity": [
+   "0.79598",
+   "_"
+  ],
+  "Charge": [
+   "0",
+   "_"
+  ],
+  "CostaldAcentricFactor": [
+   "0.634",
+   "_"
+  ],
+  "WilsonVolume": [
+   "0.0586177",
+   "m3/kmol"
+  ],
+  "UniquacR": [
+   "2.11",
+   "_"
+  ],
+  "UniquacQ": [
+   "1.97",
+   "_"
+  ],
+  "UniquacQP": [
+   "0.92",
+   "_"
+  ],
+  "ApiSrkS1": [
+   "1.678665",
+   "_"
+  ],
+  "ApiSrkS2": [
+   "-0.216396",
+   "_"
+  ],
+  "MatthiasCopemanC3": [
+   "-3.1879",
+   "_"
+  ],
+  "ChaoSeaderAcentricFactor": [
+   "0.634",
+   "_"
+  ],
+  "ChaoSeaderSolubilityParameter": [
+   "26133.3",
+   "J0.5/m1.5"
+  ],
+  "ChaoSeaderLiquidVolume": [
+   "0.0586177",
+   "m3/kmol"
+  ],
+  "UnifacVLE": [
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "UnifacLLE": [
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "Asog": {
+   "group": "1"
+  },
+  "GCmethod": {
+   "group": "1"
+  },
+  "Umr": {
+   "group": "1"
+  },
+  "ModifiedUnifac": [
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "CAS": [
+   "64-17-5",
+   null
+  ],
+  "Smiles": [
+   "CCO",
+   null
+  ]
+ },
+ "Ethylene glycol": {
+  "LibraryIndex": [
+   "1201",
+   null
+  ],
+  "CompoundID": [
+   "Ethylene glycol",
+   null
+  ],
+  "StructureFormula": [
+   "HOCH2CH2OH",
+   null
+  ],
+  "Family": [
+   "49",
+   null
+  ],
+  "CriticalTemperature": [
+   "719",
+   "K"
+  ],
+  "CriticalPressure": [
+   "8200000",
+   "Pa"
+  ],
+  "CriticalVolume": [
+   "0.191",
+   "m3/kmol"
+  ],
+  "CriticalCompressibility": [
+   "0.262",
+   "_"
+  ],
+  "NormalBoilingPointTemperature": [
+   "470.45",
+   "K"
+  ],
+  "NormalMeltingPointTemperature": [
+   "260.15",
+   "K"
+  ],
+  "TriplePointTemperature": [
+   "260.15",
+   "K"
+  ],
+  "TriplePointPressure": [
+   "0.21922",
+   "Pa"
+  ],
+  "MolecularWeight": [
+   "62.06784",
+   "kg/kmol"
+  ],
+  "LiquidVolumeAtNormalBoilingPoint": [
+   "0.055908",
+   "m3/kmol"
+  ],
+  "AcentricityFactor": [
+   "0.506776",
+   "_"
+  ],
+  "RadiusOfGyration": [
+   "2.564E-10",
+   "m"
+  ],
+  "SolubilityParameter": [
+   "33840",
+   "J0.5/m1.5"
+  ],
+  "DipoleMoment": [
+   "8.04E-30",
+   "Coulomb.m"
+  ],
+  "VanDerWaalsVolume": [
+   "0.03654",
+   "m3/kmol"
+  ],
+  "VanDerWaalsArea": [
+   "5.62E+08",
+   "m2/kmol"
+  ],
+  "HeatOfFormation": [
+   "-3.922E+08",
+   "J/kmol"
+  ],
+  "GibbsEnergyOfFormation": [
+   "-3.018E+08",
+   "J/kmol"
+  ],
+  "AbsEntropy": [
+   "304891",
+   "J/kmol/K"
+  ],
+  "HeatOfFusionAtMeltingPoint": [
+   "9958000",
+   "J/kmol"
+  ],
+  "MatthiasCopemanC1": [
+   "1.25835",
+   "_"
+  ],
+  "HeatOfCombustion": [
+   "-1.0527E+09",
+   "J/kmol"
+  ],
+  "SolidDensity": {
+   "eqno": "2",
+   "A": "23.236",
+   "B": "-0.009952",
+   "Tmin": "104.06",
+   "Tmax": "260.15"
+  },
+  "LiquidDensity": {
+   "eqno": "105",
+   "A": "1.3106",
+   "B": "0.25084",
+   "C": "720",
+   "D": "0.21838",
+   "Tmin": "260.15",
+   "Tmax": "695.8"
+  },
+  "VaporPressure": {
+   "eqno": "101",
+   "A": "68.11797",
+   "B": "-9617.267",
+   "C": "-5.83171",
+   "D": "-1.13705E-06",
+   "E": "2",
+   "Tmin": "260.15",
+   "Tmax": "720"
+  },
+  "HeatOfVaporization": {
+   "eqno": "106",
+   "A": "7.414E+07",
+   "B": "0.16807",
+   "C": "-0.19694",
+   "D": "1.0417",
+   "E": "-0.61488",
+   "Tmin": "260.15",
+   "Tmax": "695.8"
+  },
+  "SolidHeatCapacityCp": {
+   "eqno": "100",
+   "A": "24975",
+   "B": "-137.65",
+   "C": "6.7837",
+   "D": "-0.041927",
+   "E": "0.000088083",
+   "Tmin": "40",
+   "Tmax": "240"
+  },
+  "LiquidHeatCapacityCp": {
+   "eqno": "16",
+   "A": "86990",
+   "B": "-72.326",
+   "C": "9.7466",
+   "D": "0.0065456",
+   "E": "-0.0000047",
+   "Tmin": "260.15",
+   "Tmax": "493.15"
+  },
+  "IdealGasHeatCapacityCp": {
+   "eqno": "16",
+   "A": "52948",
+   "B": "-604.61",
+   "C": "12.115",
+   "D": "0.00010607",
+   "E": "-4.9352E-08",
+   "Tmin": "260.15",
+   "Tmax": "1500"
+  },
+  "SecondVirialCoefficient": {
+   "eqno": "104",
+   "A": "-0.078528",
+   "B": "282.59",
+   "C": "-200.74",
+   "D": "1071400",
+   "E": "-5423600",
+   "Tmin": "360",
+   "Tmax": "1500"
+  },
+  "LiquidViscosity": {
+   "eqno": "101",
+   "A": "-309.38",
+   "B": "14928",
+   "C": "45.49",
+   "D": "-0.000044405",
+   "E": "2",
+   "Tmin": "260.15",
+   "Tmax": "576"
+  },
+  "VaporViscosity": {
+   "eqno": "102",
+   "A": "1.2284E-07",
+   "B": "0.79557",
+   "C": "132.87",
+   "D": "-5540.3",
+   "Tmin": "260.15",
+   "Tmax": "1000"
+  },
+  "LiquidThermalConductivity": {
+   "eqno": "16",
+   "A": "0.1684",
+   "B": "-313.75",
+   "C": "-1.072",
+   "D": "-0.000058054",
+   "E": "-0.0000032443",
+   "Tmin": "260.15",
+   "Tmax": "470.45"
+  },
+  "VaporThermalConductivity": {
+   "eqno": "102",
+   "A": "-8962900",
+   "B": "-0.31257",
+   "C": "2.5313E+09",
+   "D": "-1.2955E+13",
+   "Tmin": "260.15",
+   "Tmax": "1000"
+  },
+  "SurfaceTension": {
+   "eqno": "16",
+   "A": "-0.0064328",
+   "B": "94.796",
+   "C": "-3.4232",
+   "D": "0.001824",
+   "E": "-0.0000039732",
+   "Tmin": "260.15",
+   "Tmax": "470.45"
+  },
+  "RPPHeatCapacityCp": {
+   "eqno": "4",
+   "A": "12781",
+   "B": "255.9",
+   "C": "-0.13868",
+   "D": "0.000028589",
+   "Tmin": "260.15",
+   "Tmax": "1500"
+  },
+  "RelativeStaticPermittivity": {
+   "eqno": "120",
+   "A": "-9.798016",
+   "B": "-14083.52",
+   "C": "-5.743104",
+   "Tmin": "278",
+   "Tmax": "720"
+  },
+  "AntoineVaporPressure": {
+   "eqno": "10",
+   "A": "22.236",
+   "B": "3826",
+   "C": "-113.27",
+   "Tmin": "433.1",
+   "Tmax": "647.39"
+  },
+  "LiquidViscosityRPS": {
+   "eqno": "13",
+   "A": "11.094",
+   "B": "-0.068649",
+   "C": "0.000060412",
+   "Tmin": "260.15",
+   "Tmax": "576"
+  },
+  "COSTALDVolume": [
+   "0.193662",
+   "m3/kmol"
+  ],
+  "DiameterLJ": [
+   "5.361602E-10",
+   "m"
+  ],
+  "EnergyLJ": [
+   "378.5562",
+   "K"
+  ],
+  "FullerVolume": [
+   "57.88",
+   "_"
+  ],
+  "MatthiasCopemanC2": [
+   "0",
+   "_"
+  ],
+  "Parachor": [
+   "0.0261796",
+   "kg0.25.m3/s0.5/kmol"
+  ],
+  "SpecificGravity": [
+   "1.11071",
+   "_"
+  ],
+  "Charge": [
+   "0",
+   "_"
+  ],
+  "CostaldAcentricFactor": [
+   "0.48683",
+   "_"
+  ],
+  "WilsonVolume": [
+   "0.0559089",
+   "m3/kmol"
+  ],
+  "UniquacR": [
+   "2.41",
+   "_"
+  ],
+  "UniquacQ": [
+   "2.25",
+   "_"
+  ],
+  "MatthiasCopemanC3": [
+   "0",
+   "_"
+  ],
+  "ChaoSeaderAcentricFactor": [
+   "0.48683",
+   "_"
+  ],
+  "ChaoSeaderSolubilityParameter": [
+   "33703.3",
+   "J0.5/m1.5"
+  ],
+  "ChaoSeaderLiquidVolume": [
+   "0.0559089",
+   "m3/kmol"
+  ],
+  "UnifacVLE": [
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "UnifacLLE": [
+   [
+    "group",
+    "1"
+   ]
+  ],
+  "Asog": {
+   "group": "2"
+  },
+  "GCmethod": {
+   "group": "2"
+  },
+  "Umr": {
+   "group": "1"
+  },
+  "ModifiedUnifac": [
+   [
+    "group",
+    "2"
+   ],
+   [
+    "group",
+    "2"
+   ]
+  ],
+  "CAS": [
+   "107-21-1",
+   null
+  ],
+  "Smiles": [
+   "OCCO",
+   null
+  ]
+ },
+ "Glycerol": {
+  "LibraryIndex": [
+   "1231",
+   null
+  ],
+  "CompoundID": [
+   "Glycerol",
+   null
+  ],
+  "StructureFormula": [
+   "HOCH2CH(OH)CH2OH",
+   null
+  ],
+  "Family": [
+   "49",
+   null
+  ],
+  "CriticalTemperature": [
+   "850",
+   "K"
+  ],
+  "CriticalPressure": [
+   "6660000",
+   "Pa"
+  ],
+  "CriticalVolume": [
+   "0.264",
+   "m3/kmol"
+  ],
+  "CriticalCompressibility": [
+   "0.28",
+   "_"
+  ],
+  "NormalBoilingPointTemperature": [
+   "563.15",
+   "K"
+  ],
+  "NormalMeltingPointTemperature": [
+   "291.15",
+   "K"
+  ],
+  "TriplePointTemperature": [
+   "291.33",
+   "K"
+  ],
+  "TriplePointPressure": [
+   "0.00952225",
+   "Pa"
+  ],
+  "MolecularWeight": [
+   "92.09382",
+   "kg/kmol"
+  ],
+  "LiquidVolumeAtNormalBoilingPoint": [
+   "0.0732027",
+   "m3/kmol"
+  ],
+  "AcentricityFactor": [
+   "1.544133",
+   "_"
+  ],
+  "RadiusOfGyration": [
+   "3.52E-10",
+   "m"
+  ],
+  "SolubilityParameter": [
+   "34540",
+   "J0.5/m1.5"
+  ],
+  "DipoleMoment": [
+   "1.4E-29",
+   "Coulomb.m"
+  ],
+  "VanDerWaalsVolume": [
+   "0.05136",
+   "m3/kmol"
+  ],
+  "VanDerWaalsArea": [
+   "7.65E+08",
+   "m2/kmol"
+  ],
+  "HeatOfFormation": [
+   "-5.828E+08",
+   "J/kmol"
+  ],
+  "GibbsEnergyOfFormation": [
+   "-4.471E+08",
+   "J/kmol"
+  ],
+  "AbsEntropy": [
+   "396000",
+   "J/kmol/K"
+  ],
+  "HeatOfFusionAtMeltingPoint": [
+   "1.831E+07",
+   "J/kmol"
+  ],
+  "HeatOfCombustion": [
+   "-1.477E+09",
+   "J/kmol"
+  ],
+  "SolidDensity": {
+   "eqno": "2",
+   "A": "15.131",
+   "B": "-0.002161",
+   "C": "0",
+   "D": "0",
+   "E": "0",
+   "Tmin": "90.15",
+   "Tmax": "291.15"
+  },
+  "LiquidDensity": {
+   "eqno": "105",
+   "A": "0.933664",
+   "B": "0.246209",
+   "C": "850",
+   "D": "0.220672",
+   "E": "0",
+   "Tmin": "291.33",
+   "Tmax": "850"
+  },
+  "VaporPressure": {
+   "eqno": "101",
+   "A": "99.57469",
+   "B": "-13673.87",
+   "C": "-10.07",
+   "D": "1.227718E-11",
+   "E": "2",
+   "Tmin": "291.33",
+   "Tmax": "850"
+  },
+  "HeatOfVaporization": {
+   "eqno": "106",
+   "A": "1.123245E+08",
+   "B": "1.032674",
+   "C": "-2.401706",
+   "D": "3.408528",
+   "E": "-1.535068",
+   "Tmin": "291.33",
+   "Tmax": "850"
+  },
+  "SolidHeatCapacityCp": {
+   "eqno": "4",
+   "A": "-14764.07",
+   "B": "1034.972",
+   "C": "-4.074509",
+   "D": "0.00802715",
+   "E": "0",
+   "Tmin": "25.25",
+   "Tmax": "273.15"
+  },
+  "LiquidHeatCapacityCp": {
+   "eqno": "16",
+   "A": "115.6361",
+   "B": "-33.33621",
+   "C": "11.80006",
+   "D": "0.00238285",
+   "E": "-0.0000010098",
+   "Tmin": "187.4",
+   "Tmax": "560.9999"
+  },
+  "IdealGasHeatCapacityCp": {
+   "eqno": "16",
+   "A": "31366.31",
+   "B": "-311.2541",
+   "C": "12.31511",
+   "D": "0.000195602",
+   "E": "1.752076E-09",
+   "Tmin": "273",
+   "Tmax": "1200.15"
+  },
+  "SecondVirialCoefficient": {
+   "eqno": "104",
+   "A": "0.151103",
+   "B": "-224.6228",
+   "C": "-138.7965",
+   "D": "-370017.6",
+   "E": "689661.3",
+   "Tmin": "425",
+   "Tmax": "1500"
+  },
+  "LiquidViscosity": {
+   "eqno": "10",
+   "A": "-27",
+   "B": "-10000",
+   "C": "70",
+   "Tmin": "260",
+   "Tmax": "500"
+  },
+  "VaporViscosity": {
+   "eqno": "16",
+   "A": "1.418624E-06",
+   "B": "-375.5227",
+   "C": "-11.1197",
+   "D": "0.000710923",
+   "E": "4.531819E-08",
+   "Tmin": "291.33",
+   "Tmax": "999.9998"
+  },
+  "LiquidThermalConductivity": {
+   "eqno": "16",
+   "A": "0.00821317",
+   "B": "-13.47096",
+   "C": "-1.285018",
+   "D": "0.000197192",
+   "E": "1.226656E-07",
+   "Tmin": "293.15",
+   "Tmax": "550.0002"
+  },
+  "VaporThermalConductivity": {
+   "eqno": "16",
+   "A": "-0.00880104",
+   "B": "-445.7976",
+   "C": "-2.857337",
+   "D": "0.000677005",
+   "E": "8.722756E-08",
+   "Tmin": "274",
+   "Tmax": "1000"
+  },
+  "SurfaceTension": {
+   "eqno": "16",
+   "A": "0.00257537",
+   "B": "-91.44758",
+   "C": "-2.249489",
+   "D": "0.000263632",
+   "E": "-0.0000036975",
+   "Tmin": "291.33",
+   "Tmax": "453.1501"
+  },
+  "RPPHeatCapacityCp": {
+   "eqno": "4",
+   "A": "-79.42597",
+   "B": "492.8435",
+   "C": "-0.403453",
+   "D": "0.000139591",
+   "E": "0",
+   "Tmin": "273",
+   "Tmax": "1200"
+  },
+  "RelativeStaticPermittivity": {
+   "eqno": "120",
+   "A": "-18.591",
+   "B": "-10000",
+   "C": "-139.59",
+   "Tmin": "274",
+   "Tmax": "444"
+  },
+  "AntoineVaporPressure": {
+   "eqno": "10",
+   "A": "26.02717",
+   "B": "7444.483",
+   "C": "-48.3386",
+   "Tmin": "280",
+   "Tmax": "600"
+  },
+  "LiquidViscosityRPS": {
+   "eqno": "10",
+   "A": "-27",
+   "B": "-10000",
+   "C": "70",
+   "D": "0",
+   "E": "0",
+   "Tmin": "231.15",
+   "Tmax": "473.15"
+  },
+  "FullerVolume": [
+   "84.50999",
+   "_"
+  ],
+  "SpecificGravity": [
+   "1.26078",
+   "_"
+  ],
+  "CostaldAcentricFactor": [
+   "1.544133",
+   "_"
+  ],
+  "UniquacR": [
+   "3.385629",
+   "_"
+  ],
+  "UniquacQ": [
+   "3.06",
+   "_"
+  ],
+  "UnifacVLE": [
+   [
+    "group",
+    "2"
+   ],
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "3"
+   ]
+  ],
+  "UnifacLLE": [
+   [
+    "group",
+    "2"
+   ],
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "3"
+   ]
+  ],
+  "Asog": {
+   "group": "3"
+  },
+  "GCmethod": {
+   "group": "3"
+  },
+  "Umr": {
+   "group": "3"
+  },
+  "ModifiedUnifac": [
+   [
+    "group",
+    "2"
+   ],
+   [
+    "group",
+    "1"
+   ],
+   [
+    "group",
+    "3"
+   ]
+  ],
+  "CAS": [
+   "56-81-5",
+   null
+  ],
+  "Smiles": [
+   "C(C(CO)O)O",
+   null
+  ]
+ }
+}

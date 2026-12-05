@@ -1,0 +1,31 @@
+{
+ "basis_step": "C",
+ "run_dir": "dwsim/run_heat_integrated",
+ "design_P1_top_kPa": 30.025562174709712,
+ "RR2": 0.521174320077796,
+ "T_feed_C": 95.0,
+ "errors": [],
+ "recycle_converged": true,
+ "glycol_balance": {
+  "makeup_g_h": 8.637815269592734,
+  "eg_out_g_h": 8.639819075534222,
+  "imbalance_g_h": -0.002003805941487429,
+  "history": [
+   {
+    "iter": 0,
+    "makeup_kmol_h": 0.00011379664551234581,
+    "eg_out_kmol_h": 0.00013916696438513783
+   },
+   {
+    "iter": 1,
+    "makeup_kmol_h": 0.00013916696638513782,
+    "eg_out_kmol_h": 0.00013919925042750245
+   }
+  ]
+ },
+ "dwsim_EG_loss_kg_h": 0.008639796803654155,
+ "dwsim_EG_loss_t_yr": 0.06842719068494091,
+ "python_EG_loss_kg_h": 0.007063111862062088,
+ "python_EG_D2_kg_h": 0.0009916919035994885,
+ "dwsim_EG_D2_kg_h": 0.0026320546577577393
+}

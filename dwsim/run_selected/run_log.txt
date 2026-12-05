@@ -1,0 +1,25 @@
+START 19-10-2026 23:36:22.68 
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim_RR2.json
+  NRTL Ethanol/Water: A12=-57.9601 A21=1241.7396 alpha=0.2937
+  NRTL Ethanol/Ethylene glycol: A12=390.3655 A21=78.9366 alpha=0.3
+  NRTL Water/Ethylene glycol: A12=262.1809 A21=-310.4497 alpha=0.3
+
+=== calculating step A (C-101, fresh solvent) ...
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_stepA_C101_fresh_solvent_RR2.dwxmz
+  product: {'Ethanol': 0.983871287740205, 'Water': 0.01612647844188433, 'Ethylene glycol': 2.233817910516385e-06}
+
+=== calculating step B (two columns, open loop) ...
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_stepB_two_columns_RR2.dwxmz
+  REC-1 tolerances: DWSIM defaults (closure of the glycol balance is reported below)
+
+=== calculating step C (closed recycle loop) ...
+  make-up loop 0: make-up 7.01 g/h, EG out 8.15 g/h
+
+=== calculating step C (make-up loop 1) ...
+  make-up loop 1: make-up 8.15 g/h, EG out 8.14 g/h
+  glycol balance: in 8.15 g/h, out 8.14 g/h
+  saved C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\P1_final_closed_loop_RR2.dwxmz
+  recycle converged: True
+
+STATUS: CONVERGED (no DWSIM errors)
+EXIT 0 19-10-2026 23:45:43.32 

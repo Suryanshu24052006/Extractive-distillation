@@ -1,0 +1,19 @@
+DWSIM re-run for the selected design (2 K steam margin) + glycol-balance fix
+==========================================================================
+Needed because: (1) the selected design changed (C-101 pressure re-optimised with a 12 degC steam
+approach), and (2) the build script now tightens the recycle tolerance and iterates make-up = EG losses.
+
+On the Windows PC, in PowerShell, in the folder that holds these files:
+    build_dwsim_flowsheet.py      (new version, from this zip)
+    design_for_dwsim.json         (new version, from this zip)
+
+1)  cd "<that folder>"
+2)  python build_dwsim_flowsheet.py
+    -> wait for "STATUS: CONVERGED" and lines "make-up loop ..." and "glycol balance: in X g/h, out Y g/h"
+       (X and Y should agree to the first decimal).
+3)  Send back these files:
+       dwsim_results_C.json
+       P1_final_closed_loop.dwxmz
+
+Then: compare_dwsim_python.py and the report are re-run on the cloud side (no pandas needed on the PC).
+If the run prints "REC-1 could not set ...", send the full output text as well.

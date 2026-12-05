@@ -1,0 +1,120 @@
+{
+ "pairs_on_open": {
+  "Ethanol/Water": [
+   -57.9601,
+   1241.7396,
+   0.2937
+  ],
+  "Ethanol/Ethylene glycol": [
+   1644.0484,
+   -203.7691,
+   0.3704
+  ]
+ },
+ "recycle_converged": true,
+ "streams": {
+  "PRODUCT": {
+   "T_C": 50.42064533531391,
+   "P_kPa": 30.025093812355784,
+   "molar_flow_kmol_h": 43.859482753588075,
+   "mass_flow_kg_h": 2000.1152298102393,
+   "mole_frac": {
+    "Ethanol": 0.9833980241049184,
+    "Water": 0.016599748847533888,
+    "Ethylene glycol": 2.227047547684893e-06
+   },
+   "mass_frac": {
+    "Ethanol": 0.9934392767549657,
+    "Water": 0.006557692114704717,
+    "Ethylene glycol": 3.031130329542978e-06
+   }
+  },
+  "WATER": {
+   "T_C": 45.92855462977525,
+   "P_kPa": 10.404946788340212,
+   "molar_flow_kmol_h": 9.080157436231561,
+   "mass_flow_kg_h": 164.2842592626382,
+   "mole_frac": {
+    "Ethanol": 0.0023075886123405656,
+    "Water": 0.9974052263189966,
+    "Ethylene glycol": 0.00028718506866280214
+   },
+   "mass_frac": {
+    "Ethanol": 0.0058756959997287835,
+    "Water": 0.9931391005754195,
+    "Ethylene glycol": 0.000985203424851722
+   }
+  },
+  "MAKEUP-EG": {
+   "T_C": 35.0,
+   "P_kPa": 80.02509381235579,
+   "molar_flow_kmol_h": 0.002684948382593666,
+   "mass_flow_kg_h": 0.16664894655903045,
+   "mole_frac": {
+    "Ethanol": 3.72446638632955e-10,
+    "Water": 3.72446638632955e-10,
+    "Ethylene glycol": 0.9999999992551066
+   },
+   "mass_frac": {
+    "Ethanol": 2.764400312826558e-10,
+    "Water": 1.0810317359923199e-10,
+    "Ethylene glycol": 0.9999999996154568
+   }
+  },
+  "SOLVENT": {
+   "T_C": 83.32003395417178,
+   "P_kPa": 80.02509381235579,
+   "molar_flow_kmol_h": 50.69234640688474,
+   "mass_flow_kg_h": 3140.1247940997387,
+   "mole_frac": {
+    "Ethanol": 1.951441386844232e-09,
+    "Water": 0.0027941306337658646,
+    "Ethylene glycol": 0.9972058674147928
+   },
+   "mass_frac": {
+    "Ethanol": 1.451291004767678e-09,
+    "Water": 0.0008126119585209517,
+    "Ethylene glycol": 0.999187386590188
+   }
+  },
+  "LEAN-EG": {
+   "T_C": 134.20541103201532,
+   "P_kPa": 11.404946788340212,
+   "molar_flow_kmol_h": 50.68966145850214,
+   "mass_flow_kg_h": 3139.9581451531794,
+   "mole_frac": {
+    "Ethanol": 1.951525023611047e-09,
+    "Water": 0.0027942786342714902,
+    "Ethylene glycol": 0.9972057194142034
+   },
+   "mass_frac": {
+    "Ethanol": 1.4513533583622304e-09,
+    "Water": 0.000812655086773805,
+    "Ethylene glycol": 0.9991873434618728
+   }
+  }
+ },
+ "makeup_g_h": 166.64894649494676,
+ "eg_out_g_h": 167.916024810438,
+ "dwsim_psat_Pa": {
+  "Ethanol": {
+   "350.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "380.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "410.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "440.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)"
+  },
+  "Water": {
+   "350.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "380.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "410.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "440.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)"
+  },
+  "Ethylene glycol": {
+   "350.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "380.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "410.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)",
+   "440.0": "n/a: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.\r\n   at DWSIM.Thermodynamics.PropertyPackages.PropertyPackage.AUX_PVAPi(String sub1, Double T)\r\n   --- End of inner exception stack trace ---\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)\r\n   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)\r\n   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)\r\n   at System.Reflection.MethodBase.Invoke(Object obj, Object[] parameters)"
+  }
+ },
+ "imbalance_g_h": -1.2670783154912328
+}

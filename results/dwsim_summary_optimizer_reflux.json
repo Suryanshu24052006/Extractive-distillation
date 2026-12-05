@@ -1,0 +1,41 @@
+{
+ "basis_step": "C",
+ "run_dir": "dwsim/run_selected/optimizer_reflux_0495",
+ "design_P1_top_kPa": 30.025093812355784,
+ "RR2": 0.4949409067697663,
+ "T_feed_C": 35.0,
+ "errors": [],
+ "recycle_converged": true,
+ "glycol_balance": {
+  "makeup_g_h": 166.64937621082365,
+  "eg_out_g_h": 168.57520466699623,
+  "imbalance_g_h": -1.925828456172563,
+  "history": [
+   {
+    "iter": 0,
+    "makeup_kmol_h": 0.0006203891012143527,
+    "eg_out_kmol_h": 0.0032821785869612445
+   },
+   {
+    "iter": 1,
+    "makeup_kmol_h": 0.003282178588961245,
+    "eg_out_kmol_h": 0.002508308975507754
+   },
+   {
+    "iter": 2,
+    "makeup_kmol_h": 0.0025083089775077543,
+    "eg_out_kmol_h": 0.002776518225735214
+   },
+   {
+    "iter": 3,
+    "makeup_kmol_h": 0.0027765182277352143,
+    "eg_out_kmol_h": 0.0026849483805936655
+   }
+  ]
+ },
+ "dwsim_EG_loss_kg_h": 0.16857477011082,
+ "dwsim_EG_loss_t_yr": 1.3351121792776943,
+ "python_EG_loss_kg_h": 0.03850621134778057,
+ "python_EG_D2_kg_h": 0.0323611342230826,
+ "dwsim_EG_D2_kg_h": 0.1625121961256416
+}

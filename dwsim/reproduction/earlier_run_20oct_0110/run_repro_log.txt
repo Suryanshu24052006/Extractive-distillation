@@ -1,0 +1,18 @@
+START 20-10-2026  1:14:51.30 
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim.json
+  NRTL Ethanol/Water: A12=-57.9601 A21=1241.7396 alpha=0.2937
+  NRTL Ethanol/Ethylene glycol: A12=390.3655 A21=78.9366 alpha=0.3
+  NRTL Water/Ethylene glycol: A12=262.1809 A21=-310.4497 alpha=0.3
+
+=== calculating step P1_final_closed_loop_RR2.dwxmz ...
+  NRTL pairs verified before solve
+P1_final_closed_loop_RR2.dwxmz: SOLVED
+  NRTL Ethanol/Water: A12=-57.9601 A21=1241.7396 alpha=0.2937
+  NRTL Ethanol/Ethylene glycol: A12=390.3655 A21=78.9366 alpha=0.3
+  NRTL Water/Ethylene glycol: A12=262.1809 A21=-310.4497 alpha=0.3
+
+=== calculating step P1_final_closed_loop_HI.dwxmz ...
+  NRTL pairs verified before solve
+P1_final_closed_loop_HI.dwxmz: SOLVED
+ALL SOLVED
+EXIT 0 20-10-2026  1:19:54.67 

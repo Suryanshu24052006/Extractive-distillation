@@ -1,0 +1,13 @@
+START 20-10-2026 12:33:58.21 
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim.json
+
+=== calculating step P1_final_closed_loop_persist.dwxmz ...
+  NRTL pairs verified before solve
+P1_final_closed_loop_persist.dwxmz: PASSED
+
+=== calculating step P1_final_closed_loop_HI_persist.dwxmz ...
+  NRTL pairs verified before solve
+P1_final_closed_loop_HI_persist.dwxmz: PASSED
+ALL PASSED
+PERSIST EXIT 0 20-10-2026 12:38:54.79 
+EXIT 0 20-10-2026 12:38:54.83 

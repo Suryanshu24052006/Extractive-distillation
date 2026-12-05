@@ -1,0 +1,166 @@
+{
+ "assumptions": {
+  "C_SB_m_s": 0.08,
+  "flood_fraction": 0.8,
+  "downcomer_fraction": 0.1,
+  "tray_efficiency": 0.65,
+  "tray_spacing_m": 0.6,
+  "U_kW_m2K": {
+   "reboiler (condensing LP steam)": 1.0,
+   "condenser (cooling water)": 0.8,
+   "E-102 liquid-liquid": 0.45,
+   "E-101 glycol cooler": 0.4
+  },
+  "rho_L": [
+   757.0,
+   960.0,
+   1080.0
+  ],
+  "sigma_mN_m": [
+   18.0,
+   60.0,
+   40.0
+  ]
+ },
+ "final": {
+  "columns": [
+   {
+    "column": "C-101",
+    "theoretical_trays": 35,
+    "real_trays_at_eff": 54,
+    "efficiency_assumed": 0.65,
+    "height_m": 36.4,
+    "diameter_m": 1.026181101870997,
+    "controlling_stage": 1,
+    "diameter_range_m": [
+     0.6454263427535119,
+     1.026181101870997
+    ]
+   },
+   {
+    "column": "C-102",
+    "theoretical_trays": 9,
+    "real_trays_at_eff": 14,
+    "efficiency_assumed": 0.65,
+    "height_m": 12.4,
+    "diameter_m": 0.4197096833338997,
+    "controlling_stage": 5,
+    "diameter_range_m": [
+     0.2906017557963095,
+     0.4197096833338997
+    ]
+   }
+  ],
+  "exchangers": [
+   {
+    "item": "C101 reboiler",
+    "Q_kW": 1003.7712975377707,
+    "U": 1.0,
+    "dT": 12.155172520511996,
+    "area_m2": 82.5797655972299
+   },
+   {
+    "item": "C101 condenser",
+    "Q_kW": 838.4822700847812,
+    "U": 0.8,
+    "dT": 12.774860783300616,
+    "area_m2": 82.04416904300543
+   },
+   {
+    "item": "C102 reboiler",
+    "Q_kW": 145.2765078924958,
+    "U": 1.0,
+    "dT": 12.965823447717753,
+    "area_m2": 11.204572426756853
+   },
+   {
+    "item": "C102 condenser",
+    "Q_kW": 165.36601794956823,
+    "U": 0.8,
+    "dT": 7.9948519843854795,
+    "area_m2": 25.855078097840323
+   },
+   {
+    "item": "E-101 glycol cooler",
+    "Q_kW": 118.31867314066741,
+    "U": 0.4,
+    "dT": 69.90292796746684,
+    "area_m2": 4.23153495071528
+   }
+  ]
+ },
+ "heat_integrated": {
+  "columns": [
+   {
+    "column": "C-101",
+    "theoretical_trays": 35,
+    "real_trays_at_eff": 54,
+    "efficiency_assumed": 0.65,
+    "height_m": 36.4,
+    "diameter_m": 1.0273179998400714,
+    "controlling_stage": 1,
+    "diameter_range_m": [
+     0.6053076056818026,
+     1.0273179998400714
+    ]
+   },
+   {
+    "column": "C-102",
+    "theoretical_trays": 9,
+    "real_trays_at_eff": 14,
+    "efficiency_assumed": 0.65,
+    "height_m": 12.4,
+    "diameter_m": 0.41976717329527,
+    "controlling_stage": 5,
+    "diameter_range_m": [
+     0.29064847022748347,
+     0.41976717329527
+    ]
+   }
+  ],
+  "exchangers": [
+   {
+    "item": "C101 reboiler",
+    "Q_kW": 890.4358776003188,
+    "U": 1.0,
+    "dT": 12.04782577976107,
+    "area_m2": 73.90842911225911
+   },
+   {
+    "item": "C101 condenser",
+    "Q_kW": 840.3582911992994,
+    "U": 0.8,
+    "dT": 12.775154519455922,
+    "area_m2": 82.22584411009234
+   },
+   {
+    "item": "C102 reboiler",
+    "Q_kW": 145.37101135618354,
+    "U": 1.0,
+    "dT": 12.862929305858927,
+    "area_m2": 11.301547874477441
+   },
+   {
+    "item": "C102 condenser",
+    "Q_kW": 165.47825293370843,
+    "U": 0.8,
+    "dT": 8.050620415367518,
+    "area_m2": 25.693400693975303
+   },
+   {
+    "item": "E-102 feed/lean-EG",
+    "Q_kW": 117.06857351751262,
+    "U": 0.45,
+    "dT": 44.25484475425535,
+    "area_m2": 5.878506342957115
+   },
+   {
+    "item": "E-101 glycol cooler",
+    "Q_kW": 3.0676731561442216,
+    "U": 0.4,
+    "dT": 46.414403080356244,
+    "area_m2": 0.1652328238948385
+   }
+  ]
+ }
+}

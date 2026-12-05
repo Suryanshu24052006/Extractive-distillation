@@ -1,0 +1,18 @@
+{
+  "checks": "PASS",
+  "scope": "Saved-evidence consistency and interpolation only; no new process simulation",
+  "Q1": {
+    "peak_RR": 1.5999999999999999,
+    "peak_vv": 99.8829241119934,
+    "last_RR": 4.0,
+    "last_vv": 99.73603874462646,
+    "all_20_converged_in_record": true
+  },
+  "Q4": {
+    "CW_lower_kPa": 6.5921470891904255,
+    "LP_upper_kPa": 11.92229936623587,
+    "reserve_upper_kPa": 10.925565939131758,
+    "glycol_limit_kPa": 20.260446282170086,
+    "selected_top_kPa": 10.404946788340212
+  }
+}

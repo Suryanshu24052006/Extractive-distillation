@@ -1,0 +1,587 @@
+{
+ "all_passed": true,
+ "restored_by_script": false,
+ "runs": [
+  {
+   "file": "C:\\Users\\Suryanshu\\OneDrive\\Desktop\\P1_DWSIM_rerun\\P1_final_closed_loop_persist.dwxmz",
+   "pairs_on_open": {
+    "Ethanol/Water": [
+     -57.9601,
+     1241.7396,
+     0.2937
+    ],
+    "Ethanol/Ethylene glycol": [
+     390.36550375103417,
+     78.936570054222,
+     0.3
+    ],
+    "Water/Ethylene glycol": [
+     262.18085867183885,
+     -310.4497180448336,
+     0.3
+    ]
+   },
+   "component_name_on_open": "NRTL",
+   "restored_by_script": false,
+   "pairs_applied_and_verified": {
+    "Ethanol/Water": [
+     -57.9601,
+     1241.7396,
+     0.2937
+    ],
+    "Ethanol/Ethylene glycol": [
+     390.36550375103417,
+     78.936570054222,
+     0.3
+    ],
+    "Water/Ethylene glycol": [
+     262.18085867183885,
+     -310.4497180448336,
+     0.3
+    ]
+   },
+   "gamma_check": [
+    {
+     "T_K": 350.0,
+     "x": [
+      0.3,
+      0.3,
+      0.4
+     ],
+     "python": [
+      1.5218592227471393,
+      1.1851283401853834,
+      0.9734420750708395
+     ],
+     "dwsim": [
+      1.5218592227471393,
+      1.1851283401853834,
+      0.9734420750708395
+     ],
+     "note": null,
+     "max_rel_diff": 0.0
+    },
+    {
+     "T_K": 380.0,
+     "x": [
+      0.05,
+      0.15,
+      0.8
+     ],
+     "python": [
+      1.8029171409078377,
+      0.9576976482349701,
+      0.9940494256505845
+     ],
+     "dwsim": [
+      1.802917140907838,
+      0.9576976482349701,
+      0.9940494256505845
+     ],
+     "note": null,
+     "max_rel_diff": 2.220446049250313e-16
+    },
+    {
+     "T_K": 330.0,
+     "x": [
+      0.8,
+      0.15,
+      0.05
+     ],
+     "python": [
+      1.0309220839815705,
+      2.1200651970900153,
+      1.4707732661742454
+     ],
+     "dwsim": [
+      1.0309220839815705,
+      2.1200651970900157,
+      1.4707732661742454
+     ],
+     "note": null,
+     "max_rel_diff": 2.220446049250313e-16
+    }
+   ],
+   "solver_messages": [],
+   "pairs_after_solve": {
+    "Ethanol/Water": [
+     -57.9601,
+     1241.7396,
+     0.2937
+    ],
+    "Ethanol/Ethylene glycol": [
+     390.36550375103417,
+     78.936570054222,
+     0.3
+    ],
+    "Water/Ethylene glycol": [
+     262.18085867183885,
+     -310.4497180448336,
+     0.3
+    ]
+   },
+   "recycles": {
+    "REC-1": {
+     "Converged": true,
+     "IterationsTaken": 1,
+     "MaximumIterations": 50,
+     "ConvergenceHistory": {
+      "Entalpia": "148.24228852165362",
+      "Entalpia0": "0.0",
+      "EntalpiaE": "-9.50490175455343e-09",
+      "EntalpiaE0": "0.0",
+      "Entropia": "0.0",
+      "Entropia0": "0.0",
+      "EntropiaE": "0.0",
+      "EntropiaE0": "0.0",
+      "Pressao": "80025.09381235579",
+      "Pressao0": "0.0",
+      "PressaoE": "0.0",
+      "PressaoE0": "0.0",
+      "Temperatura": "356.4723619760761",
+      "Temperatura0": "0.0",
+      "TemperaturaE": "5.684341886080802e-14",
+      "TemperaturaE0": "0.0",
+      "VazaoMassica": "0.8725358306068113",
+      "VazaoMassica0": "0.0",
+      "VazaoMassicaE": "3.809489543915973e-10",
+      "VazaoMassicaE0": "0.0"
+     },
+     "ConvergenceParameters": {
+      "Composicao": "0.001",
+      "Entalpia": "1.0",
+      "Entropia": "0.01",
+      "FracaoVapor": "0.01",
+      "Pressao": "0.1",
+      "Temperatura": "0.1",
+      "VazaoMassica": "0.01",
+      "VazaoMassicaRelativa": "0.0001"
+     }
+    }
+   },
+   "component_balance": {
+    "Ethanol": {
+     "in_kg_h": 1987.9583117035386,
+     "out_kg_h": 1987.9583117039513,
+     "closure_kg_h": -4.126832209294662e-10,
+     "closure_rel": -2.0759148645111194e-13
+    },
+    "Water": {
+     "in_kg_h": 176.27362912147854,
+     "out_kg_h": 176.27362942977228,
+     "closure_kg_h": -3.082937496401428e-07,
+     "closure_rel": -1.7489499174518758e-09
+    },
+    "Ethylene glycol": {
+     "in_kg_h": 0.008145298367115687,
+     "out_kg_h": 0.008144235647108311,
+     "closure_kg_h": 1.0627200073762277e-06,
+     "closure_rel": 0.00013048738438131474
+    }
+   },
+   "energy_balance": {
+    "H_in_kW": 16.019078468656044,
+    "H_out_kW": 40.277890796661424,
+    "heat_in_kW": 1152.9195752540777,
+    "heat_out_kW": 1128.6607538807266,
+    "closure_kW": 9.04534574885929e-06,
+    "closure_rel_to_reboilers": 7.845599938630497e-09,
+    "duties_kW": {
+     "Q-C101-REB": 1007.2193943474156,
+     "Q-C102-REB": 145.61668360576232,
+     "W-P102": 0.0834973008997838,
+     "Q-C101-COND": 838.3227669346421,
+     "Q-C102-COND": 165.19625324549062,
+     "Q-E101": 125.14173370059383
+    }
+   },
+   "streams": {
+    "RS-FEED": {
+     "T_C": 35.0,
+     "P_kPa": 395.625,
+     "molar_flow_kmol_h": 52.93695524143712,
+     "mass_flow_kg_h": 2164.231940825015,
+     "mole_frac": {
+      "Ethanol": 0.815163655511171,
+      "Water": 0.18483634448881017,
+      "Ethylene glycol": 1.8890395101855736e-14
+     },
+     "mass_frac": {
+      "Ethanol": 0.9185514150325652,
+      "Water": 0.08144858496740613,
+      "Ethylene glycol": 2.8678922452433384e-14
+     }
+    },
+    "MAKEUP-EG": {
+     "T_C": 35.0,
+     "P_kPa": 80.02509381235579,
+     "molar_flow_kmol_h": 0.00013123218770273826,
+     "mass_flow_kg_h": 0.008145298369131566,
+     "mole_frac": {
+      "Ethanol": 7.6200817612304e-09,
+      "Water": 7.6200817612304e-09,
+      "Ethylene glycol": 0.9999999847598365
+     },
+     "mass_frac": {
+      "Ethanol": 5.655832102429383e-09,
+      "Water": 2.211739728070975e-09,
+      "Ethylene glycol": 0.9999999921324282
+     }
+    },
+    "PRODUCT": {
+     "T_C": 50.42192854718252,
+     "P_kPa": 30.025093812355784,
+     "molar_flow_kmol_h": 43.85701137801513,
+     "mass_flow_kg_h": 2000.5840781647282,
+     "mole_frac": {
+      "Ethanol": 0.983870692415518,
+      "Water": 0.016127073777932967,
+      "Ethylene glycol": 2.23380654890245e-06
+     },
+     "mass_frac": {
+      "Ethanol": 0.9936278496004934,
+      "Water": 0.006369110953610134,
+      "Ethylene glycol": 3.0394458964335256e-06
+     }
+    },
+    "WATER": {
+     "T_C": 46.473466803086865,
+     "P_kPa": 10.404946788340212,
+     "molar_flow_kmol_h": 9.080075095609658,
+     "mass_flow_kg_h": 163.65600720464258,
+     "mole_frac": {
+      "Ethanol": 0.0002922656982623141,
+      "Water": 0.9997040727697338,
+      "Ethylene glycol": 3.6615320039278168e-06
+     },
+     "mass_frac": {
+      "Ethanol": 0.0007470313753539794,
+      "Water": 0.9992403594414239,
+      "Ethylene glycol": 1.2609183222219917e-05
+     }
+    }
+   },
+   "saved_as": "P1_final_closed_loop_persist_resolved.dwxmz",
+   "acceptance": {
+    "passed": true,
+    "failures": [],
+    "worst_component_rel": 0.00013048738438131474,
+    "energy_rel": 7.845599938630497e-09,
+    "tolerances": {
+     "component_rel": 0.001,
+     "energy_rel_to_reboilers": 0.0001
+    }
+   },
+   "status": "PASSED"
+  },
+  {
+   "file": "C:\\Users\\Suryanshu\\OneDrive\\Desktop\\P1_DWSIM_rerun\\P1_final_closed_loop_HI_persist.dwxmz",
+   "pairs_on_open": {
+    "Ethanol/Water": [
+     -57.9601,
+     1241.7396,
+     0.2937
+    ],
+    "Ethanol/Ethylene glycol": [
+     390.36550375103417,
+     78.936570054222,
+     0.3
+    ],
+    "Water/Ethylene glycol": [
+     262.18085867183885,
+     -310.4497180448336,
+     0.3
+    ]
+   },
+   "component_name_on_open": "NRTL",
+   "restored_by_script": false,
+   "pairs_applied_and_verified": {
+    "Ethanol/Water": [
+     -57.9601,
+     1241.7396,
+     0.2937
+    ],
+    "Ethanol/Ethylene glycol": [
+     390.36550375103417,
+     78.936570054222,
+     0.3
+    ],
+    "Water/Ethylene glycol": [
+     262.18085867183885,
+     -310.4497180448336,
+     0.3
+    ]
+   },
+   "gamma_check": [
+    {
+     "T_K": 350.0,
+     "x": [
+      0.3,
+      0.3,
+      0.4
+     ],
+     "python": [
+      1.5218592227471393,
+      1.1851283401853834,
+      0.9734420750708395
+     ],
+     "dwsim": [
+      1.5218592227471393,
+      1.1851283401853834,
+      0.9734420750708395
+     ],
+     "note": null,
+     "max_rel_diff": 0.0
+    },
+    {
+     "T_K": 380.0,
+     "x": [
+      0.05,
+      0.15,
+      0.8
+     ],
+     "python": [
+      1.8029171409078377,
+      0.9576976482349701,
+      0.9940494256505845
+     ],
+     "dwsim": [
+      1.802917140907838,
+      0.9576976482349701,
+      0.9940494256505845
+     ],
+     "note": null,
+     "max_rel_diff": 2.220446049250313e-16
+    },
+    {
+     "T_K": 330.0,
+     "x": [
+      0.8,
+      0.15,
+      0.05
+     ],
+     "python": [
+      1.0309220839815705,
+      2.1200651970900153,
+      1.4707732661742454
+     ],
+     "dwsim": [
+      1.0309220839815705,
+      2.1200651970900157,
+      1.4707732661742454
+     ],
+     "note": null,
+     "max_rel_diff": 2.220446049250313e-16
+    }
+   ],
+   "solver_messages": [],
+   "pairs_after_solve": {
+    "Ethanol/Water": [
+     -57.9601,
+     1241.7396,
+     0.2937
+    ],
+    "Ethanol/Ethylene glycol": [
+     390.36550375103417,
+     78.936570054222,
+     0.3
+    ],
+    "Water/Ethylene glycol": [
+     262.18085867183885,
+     -310.4497180448336,
+     0.3
+    ]
+   },
+   "recycles": {
+    "REC-1": {
+     "Converged": true,
+     "IterationsTaken": 1,
+     "MaximumIterations": 50,
+     "ConvergenceHistory": {
+      "Entalpia": "146.95009698202998",
+      "Entalpia0": "0.0",
+      "EntalpiaE": "-1.5643053075109492e-08",
+      "EntalpiaE0": "0.0",
+      "Entropia": "0.0",
+      "Entropia0": "0.0",
+      "EntropiaE": "0.0",
+      "EntropiaE0": "0.0",
+      "Pressao": "80025.56217470972",
+      "Pressao0": "0.0",
+      "PressaoE": "0.0",
+      "PressaoE0": "0.0",
+      "Temperatura": "355.9898745935362",
+      "Temperatura0": "0.0",
+      "TemperaturaE": "5.684341886080802e-14",
+      "TemperaturaE0": "0.0",
+      "VazaoMassica": "0.8763505085775113",
+      "VazaoMassica0": "0.0",
+      "VazaoMassicaE": "6.342829381439158e-10",
+      "VazaoMassicaE0": "0.0"
+     },
+     "ConvergenceParameters": {
+      "Composicao": "0.001",
+      "Entalpia": "1.0",
+      "Entropia": "0.01",
+      "FracaoVapor": "0.01",
+      "Pressao": "0.1",
+      "Temperatura": "0.1",
+      "VazaoMassica": "0.01",
+      "VazaoMassicaRelativa": "0.0001"
+     }
+    },
+    "REC-2": {
+     "Converged": true,
+     "IterationsTaken": 1,
+     "MaximumIterations": 50,
+     "ConvergenceHistory": {
+      "Entalpia": "204.38524151601604",
+      "Entalpia0": "0.0",
+      "EntalpiaE": "0.0",
+      "EntalpiaE0": "0.0",
+      "Entropia": "0.0",
+      "Entropia0": "0.0",
+      "EntropiaE": "0.0",
+      "EntropiaE0": "0.0",
+      "Pressao": "395625.0",
+      "Pressao0": "0.0",
+      "PressaoE": "0.0",
+      "PressaoE0": "0.0",
+      "Temperatura": "368.15",
+      "Temperatura0": "0.0",
+      "TemperaturaE": "0.0",
+      "TemperaturaE0": "0.0",
+      "VazaoMassica": "0.6011755391180598",
+      "VazaoMassica0": "0.0",
+      "VazaoMassicaE": "0.0",
+      "VazaoMassicaE0": "0.0"
+     },
+     "ConvergenceParameters": {
+      "Composicao": "0.001",
+      "Entalpia": "1.0",
+      "Entropia": "0.01",
+      "FracaoVapor": "0.01",
+      "Pressao": "0.1",
+      "Temperatura": "0.1",
+      "VazaoMassica": "0.01",
+      "VazaoMassicaRelativa": "0.0001"
+     }
+    }
+   },
+   "component_balance": {
+    "Ethanol": {
+     "in_kg_h": 1987.9583117035386,
+     "out_kg_h": 1987.9583117036734,
+     "closure_kg_h": -1.348325895378366e-10,
+     "closure_rel": -6.782465645483559e-14
+    },
+    "Water": {
+     "in_kg_h": 176.27362912147854,
+     "out_kg_h": 176.27362963507693,
+     "closure_kg_h": -5.135983940363076e-07,
+     "closure_rel": -2.9136428125951855e-09
+    },
+    "Ethylene glycol": {
+     "in_kg_h": 0.008637792940810273,
+     "out_kg_h": 0.008636023261973243,
+     "closure_kg_h": 1.769678837030414e-06,
+     "closure_rel": 0.00020491825732137507
+    }
+   },
+   "energy_balance": {
+    "H_in_kW": 16.01908179831913,
+    "H_out_kW": 40.30854089253388,
+    "heat_in_kW": 1050.0153913112113,
+    "heat_out_kW": 1025.7259679806812,
+    "closure_kW": -3.576368465729729e-05,
+    "closure_rel_to_reboilers": -3.406015278751032e-08,
+    "duties_kW": {
+     "Q-C101-REB": 904.255858766951,
+     "Q-C102-REB": 145.67571741207234,
+     "W-P102": 0.08381513218786049,
+     "Q-C101-COND": 840.1971318610425,
+     "Q-C102-COND": 165.29703851543536,
+     "Q-E101": 20.231797604203376
+    }
+   },
+   "streams": {
+    "RS-FEED": {
+     "T_C": 35.0,
+     "P_kPa": 395.625,
+     "molar_flow_kmol_h": 52.93695524143712,
+     "mass_flow_kg_h": 2164.231940825015,
+     "mole_frac": {
+      "Ethanol": 0.815163655511171,
+      "Water": 0.18483634448881017,
+      "Ethylene glycol": 1.8890395101855736e-14
+     },
+     "mass_frac": {
+      "Ethanol": 0.9185514150325652,
+      "Water": 0.08144858496740613,
+      "Ethylene glycol": 2.8678922452433384e-14
+     }
+    },
+    "MAKEUP-EG": {
+     "T_C": 35.0,
+     "P_kPa": 80.02556217470972,
+     "molar_flow_kmol_h": 0.00013916696638513782,
+     "mass_flow_kg_h": 0.008637792942826152,
+     "mole_frac": {
+      "Ethanol": 7.185613267106423e-09,
+      "Water": 7.185613267106423e-09,
+      "Ethylene glycol": 0.9999999856287735
+     },
+     "mass_frac": {
+      "Ethanol": 5.3333577575809684e-09,
+      "Water": 2.085634619774259e-09,
+      "Ethylene glycol": 0.9999999925810077
+     }
+    },
+    "PRODUCT": {
+     "T_C": 50.422295153576556,
+     "P_kPa": 30.025562174709712,
+     "molar_flow_kmol_h": 43.858638927438456,
+     "mass_flow_kg_h": 2000.676334953238,
+     "mole_frac": {
+      "Ethanol": 0.9838853760280367,
+      "Water": 0.0161124170434736,
+      "Ethylene glycol": 2.2069284896646184e-06
+     },
+     "mass_frac": {
+      "Ethanol": 0.9936337319213767,
+      "Water": 0.006363265231601275,
+      "Ethylene glycol": 3.0028470220547767e-06
+     }
+    },
+    "WATER": {
+     "T_C": 46.63008016962527,
+     "P_kPa": 10.451083255451664,
+     "molar_flow_kmol_h": 9.078455480965008,
+     "mass_flow_kg_h": 163.56424240877416,
+     "mole_frac": {
+      "Ethanol": 4.4995874599035344e-05,
+      "Water": 0.999950339722552,
+      "Ethylene glycol": 4.664402848882717e-06
+     },
+     "mass_frac": {
+      "Ethanol": 0.00011505349230395796,
+      "Water": 0.9998688776026056,
+      "Ethylene glycol": 1.606890509048362e-05
+     }
+    }
+   },
+   "saved_as": "P1_final_closed_loop_HI_persist_resolved.dwxmz",
+   "acceptance": {
+    "passed": true,
+    "failures": [],
+    "worst_component_rel": 0.00020491825732137507,
+    "energy_rel": -3.406015278751032e-08,
+    "tolerances": {
+     "component_rel": 0.001,
+     "energy_rel_to_reboilers": 0.0001
+    }
+   },
+   "status": "PASSED"
+  }
+ ]
+}

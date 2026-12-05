@@ -1,0 +1,12 @@
+START 20-10-2026 12:31:07.27 
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim.json
+P1_final_closed_loop_persist.dwxmz: FAILED: 'IPropertyPackage' object has no attribute 'ComponentName'
+P1_final_closed_loop_HI_persist.dwxmz: FAILED: 'IPropertyPackage' object has no attribute 'ComponentName'
+NOT ALL PASSED - see reproduce_dwsim.json
+PERSIST EXIT 1 20-10-2026 12:31:45.17 
+using design file: C:\Users\Suryanshu\OneDrive\Desktop\P1_DWSIM_rerun\design_for_dwsim.json
+  NRTL Ethanol/Water: A12=-57.9601 A21=1241.7396 alpha=0.2937
+  NRTL Ethanol/Ethylene glycol: A12=390.3655 A21=78.9366 alpha=0.3
+  NRTL Water/Ethylene glycol: A12=262.1809 A21=-310.4497 alpha=0.3
+envelope: StreamSpec.Pressure_and_VaporFraction, VF = 0 min T 351.5302678608393 x_az(parabola) 0.8680256494736103 x_az(y=x) 0.8681597514541958
+EXIT 0 20-10-2026 12:31:54.10 

@@ -1,0 +1,180 @@
+{
+ "design": {
+  "N1": 37,
+  "NS1": 3,
+  "NF1": 23,
+  "P1_top_kPa": 34.63515414017085,
+  "RR1": 0.6845230543141365,
+  "S": 49.87057028174003,
+  "T_solv_C": 82.02230273909777,
+  "etoh_rec_D1": 0.999145288761429,
+  "N2": 11,
+  "NF2": 6,
+  "P2_top_kPa": 10.438375906066668,
+  "RR2": 0.5355701515725879,
+  "xw_recycle": 0.0023583593538349275,
+  "dP1_kPa": 0.7,
+  "dP2_kPa": 0.1,
+  "model": "NRTL",
+  "T_feed_C": 35.0,
+  "vv_margin": 0.1
+ },
+ "result": {
+  "ok": true,
+  "feasible": true,
+  "design": {
+   "N1": 37,
+   "NS1": 3,
+   "NF1": 23,
+   "P1_top_kPa": 34.63515414017085,
+   "RR1": 0.6845230543141365,
+   "S": 49.87057028174003,
+   "T_solv_C": 82.02230273909777,
+   "etoh_rec_D1": 0.999145288761429,
+   "N2": 11,
+   "NF2": 6,
+   "P2_top_kPa": 10.438375906066668,
+   "RR2": 0.5355701515725879,
+   "xw_recycle": 0.0023583593538349275,
+   "dP1_kPa": 0.7,
+   "dP2_kPa": 0.1,
+   "model": "NRTL",
+   "T_feed_C": 35.0,
+   "vv_margin": 0.1
+  },
+  "constraints": {
+   "purity_mole_EtOH_free": 0.004066042586905461,
+   "purity_vv": 1.2041718036870375e-06,
+   "heat_integration": 0.0,
+   "EG_ppm_mass": 46.42442724449439,
+   "recovery": 0.004145288761428945,
+   "glycol_T_max_C": 12.566024765816223,
+   "steam_C101": 0.0,
+   "steam_C102": 0.0,
+   "cw_C101": 0.0,
+   "cw_C102": 0.0,
+   "cw_E101": 0.0
+  },
+  "recycle_iterations": 3,
+  "recycle_final_change": 1.6258733387397584e-09,
+  "product_L_h": 2514.8165603546277,
+  "product_vv": 99.6000012041718,
+  "product_x_etoh_free": 0.9833265354047186,
+  "product_EG_ppm": 3.57557275550561,
+  "recovery": 0.9991452887614289,
+  "product_kg_h": 1999.4368080273648,
+  "T_glycol_streams": {
+   "C-101 bottoms": 137.43397523418378,
+   "C-102 bottoms / E-101 inlet": 134.52355810498972,
+   "C-101 hottest stage": 137.43397523418378,
+   "C-102 hottest stage": 134.52355810498972
+  },
+  "makeup_EG_kg_h": 0.014828979303277489,
+  "EG_loss_D1_kg_h": 0.007149131777137745,
+  "EG_loss_D2_kg_h": 0.007679847526139745,
+  "ethanol_loss_D2_kg_h": 1.699130310823846,
+  "C101": {
+   "T_top_C": 53.4506290818598,
+   "T_bot_C": 137.43397523418378,
+   "P_top_kPa": 34.63515414017085,
+   "P_bot_kPa": 59.83515414017084,
+   "Qc_kW": 836.1619765073694,
+   "Qr_kW": 1013.2743147772065,
+   "D": [
+    43.115399205891684,
+    0.7310725952035606,
+    0.00011518254505292509
+   ],
+   "B": [
+    0.03688336257190964,
+    9.171614291648645,
+    49.87045509919498
+   ],
+   "reflux_kmol_h": 30.01399964329192,
+   "energy_balance_error_kW": 5.298190646701389e-13,
+   "mass_balance_error": 2.468164561619801e-14,
+   "residual": 8.133729669886536e-12,
+   "iterations": 1
+  },
+  "C102": {
+   "T_top_C": 45.53072260677885,
+   "T_bot_C": 134.52355810498972,
+   "P_top_kPa": 10.438375906066668,
+   "P_bot_kPa": 11.438375906066668,
+   "Qc_kW": 167.36923750041296,
+   "Qr_kW": 141.61836717887613,
+   "D": [
+    0.03688274034944196,
+    9.053600698365555,
+    0.0001237331205039477
+   ],
+   "B": [
+    6.222224676851045e-07,
+    0.1180135932830861,
+    49.87033136607448
+   ],
+   "reflux_kmol_h": 4.868657860906794,
+   "energy_balance_error_kW": -1.3245476616753471e-13,
+   "mass_balance_error": 7.105427357601002e-15,
+   "residual": 4.146048581607689e-10,
+   "iterations": 1
+  },
+  "E101_duty_kW": 119.48909917956644,
+  "E102_duty_kW": 0.0,
+  "E102_lean_EG_out_C": 134.52355810498972,
+  "steam_C101": {
+   "level": "LP",
+   "kg_h": 1719.4239354239257,
+   "cost_h": 2751.0782966782813,
+   "approach_C": 10.035445775742915
+  },
+  "steam_C102": {
+   "level": "LP",
+   "kg_h": 240.31203265677732,
+   "cost_h": 384.4992522508437,
+   "approach_C": 12.945862904936973
+  },
+  "cw_C101": {
+   "m3_h": 72.37582927620231,
+   "T_return_C": 42.0,
+   "cost_h": 289.50331710480924,
+   "approach_hot_end": 11.894030062179695,
+   "approach_cold_end": 21.4506290818598
+  },
+  "cw_C102": {
+   "m3_h": 14.81898338773766,
+   "T_return_C": 41.77598135587891,
+   "cost_h": 59.27593355095064,
+   "approach_hot_end": 5.0,
+   "approach_cold_end": 13.530722606778852
+  },
+  "cw_E101": {
+   "m3_h": 10.342640404088366,
+   "T_return_C": 42.0,
+   "cost_h": 41.37056161635346,
+   "approach_hot_end": 92.52355810498972,
+   "approach_cold_end": 50.02230273909777
+  },
+  "solvent_feed": [
+   6.222224676851045e-07,
+   0.1180135932830861,
+   49.87057028174004
+  ],
+  "cost": {
+   "LP_kg_per_L": 0.7792759118002429,
+   "MP_kg_per_L": 0.0,
+   "CW_m3_per_L": 0.0387851164198927,
+   "CW_m3_h": 97.53745306802834,
+   "EG_makeup_kg_per_L": 5.896644525510193e-06,
+   "EG_makeup_t_per_yr": 0.1174455160819577,
+   "steam_Rs_h": 3135.577548929125,
+   "cw_Rs_h": 390.14981227211337,
+   "eg_Rs_h": 0.8897387581966494,
+   "total_Rs_h": 3526.6170999594347,
+   "Rs_per_L": 1.40233572323149,
+   "annual_Rs_lakh": 279.3080743167872,
+   "product_ML_per_yr": 19.91734715800865
+  }
+ },
+ "note": "37-stage C-101 selected. Running cost is flat across 37-43 stages: 1.4023 (37) -> 1.3951 (43) Rs/L, i.e. 0.0072 Rs/L = ~Rs 1.4 lakh/yr for 6 extra trays (see results/stage_count.json, constant-reboiler-pressure version). At ~Rs 1-2 lakh/installed tray that is a 4-8 yr payback, so the extra stages are not clearly worth the capital; 37 is the capital-light choice. The whole 37-43 band (0.5%) is smaller than the +/-2sigma thermodynamic-model cost band (~0.7%). Every optimum here sits on the LP-steam 10 degC approach."
+}

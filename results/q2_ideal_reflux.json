@@ -1,0 +1,80 @@
+{
+ "Ideal": [
+  {
+   "RR": 0.68,
+   "converged": true,
+   "product_vv": 99.35297957595282,
+   "Qr_kW": 882.0475312976873
+  },
+  {
+   "RR": 1.0,
+   "converged": true,
+   "product_vv": 99.95061935175283,
+   "Qr_kW": 1017.5768430846964
+  },
+  {
+   "RR": 1.5,
+   "converged": true,
+   "product_vv": 99.99937082775692,
+   "Qr_kW": 1260.599885369651
+  },
+  {
+   "RR": 2.0,
+   "converged": true,
+   "product_vv": 99.9999440524924,
+   "Qr_kW": 1505.7120139009935
+  },
+  {
+   "RR": 3.0,
+   "converged": true,
+   "product_vv": 99.99999648458424,
+   "Qr_kW": 1995.9943545335311
+  },
+  {
+   "RR": 5.0,
+   "converged": true,
+   "product_vv": 99.99999974010963,
+   "Qr_kW": 2976.5654966743696
+  }
+ ],
+ "NRTL": [
+  {
+   "RR": 0.68,
+   "converged": true,
+   "product_vv": 95.27350500228036,
+   "Qr_kW": 1023.6287526847393
+  },
+  {
+   "RR": 1.0,
+   "converged": true,
+   "product_vv": 95.40296837032369,
+   "Qr_kW": 1207.7510238602379
+  },
+  {
+   "RR": 1.5,
+   "converged": true,
+   "product_vv": 95.60814747963938,
+   "Qr_kW": 1491.7080982090947
+  },
+  {
+   "RR": 2.0,
+   "converged": true,
+   "product_vv": 95.8052001568408,
+   "Qr_kW": 1771.7591470456296
+  },
+  {
+   "RR": 3.0,
+   "converged": true,
+   "product_vv": 96.10520940660909,
+   "Qr_kW": 2327.141168858422
+  },
+  {
+   "RR": 5.0,
+   "converged": true,
+   "product_vv": 96.38643687790379,
+   "Qr_kW": 3439.995865068313
+  }
+ ],
+ "ideal_min_RR_meeting_spec_in_sweep": 1.0,
+ "nrtl_max_vv_in_sweep": 96.38643687790379
+}

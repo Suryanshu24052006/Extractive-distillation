@@ -1,0 +1,14 @@
+{
+ "selected": {
+  "overall_EtOH_water_balance_kmol_h": [
+   3.137524962060212e-13,
+   -1.822417772245899e-10
+  ]
+ },
+ "heat_integrated": {
+  "overall_EtOH_water_balance_kmol_h": [
+   2.672653764967947e-13,
+   -2.6424729071550246e-10
+  ]
+ }
+}

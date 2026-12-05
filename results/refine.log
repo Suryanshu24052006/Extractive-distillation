@@ -1,0 +1,8 @@
+refine: 8/48 candidates feasible under current rules
+  start 37/3/23  ->  1.4118 Rs/L-equiv
+  start 37/3/23  ->  1.3934 Rs/L-equiv
+  start 37/3/23  ->  1.3926 Rs/L-equiv
+  start 37/3/23  ->  1.3973 Rs/L-equiv
+best: {'N1': 37, 'NS1': 3, 'NF1': 23, 'P1_top_kPa': 30.025093812355788, 'RR1': 0.6801844765186598, 'S': 50.57456335373604, 'T_solv_C': 83.32248728168379, 'etoh_rec_D1': 0.9994173361717286, 'N2': 11, 'NF2': 5, 'P2_top_kPa': 10.404946788340212, 'RR2': 0.4949409067697663, 'xw_recycle': 0.0022725957772716846, 'dP1_kPa': 0.7, 'dP2_kPa': 0.1, 'model': 'NRTL', 'T_feed_C': 35.0, 'vv_margin': 0.1}
+feasible: True Rs/L: 1.3925990905543841
+EXIT 0
